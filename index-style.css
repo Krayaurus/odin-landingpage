@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+
+}
+
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+}
+
+/* HEADER SPECIFIC */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: cornflowerblue;
+    padding: 20px;
+    padding-right: 36px;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+}
+
+.header-links a {
+    display: inline-block;
+    padding: 0px;
+    font-weight: 700;
+    color: navy;
+}
