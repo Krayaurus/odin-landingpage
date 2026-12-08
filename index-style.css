@@ -41,3 +41,41 @@ img {
     font-weight: 700;
     color: navy;
 }
+
+/* END OF HEADER */
+
+/* SECTION 1 SPECIFIC */
+.section-1 {
+    display: flex;
+    background-color: cornsilk;
+}
+
+.section-1 > div {
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+    gap: 16px
+}
+
+.section-1 h2 {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.section-1 img {
+    width: 475px;
+    height: 175px;
+    margin: auto auto;
+}
+
+.section-1 button {
+    align-self: center;
+    padding: 10px;
+    border-radius: 15px;
+    border-color: black;
+    border: 40px;
+    font-size: 14px;
+}
+/* END OF SECTION 1 */
