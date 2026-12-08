@@ -79,3 +79,40 @@ img {
     font-size: 14px;
 }
 /* END OF SECTION 1 */
+
+/* SECTION 2 SPECIFIC */
+.section-2 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: lightgray;
+    padding-bottom: 20px;
+}
+
+.section-2 > div {
+    display: flex;
+    gap: 30px;
+}
+
+
+.section-2 img{
+    width: 130px;
+    height: 130px;
+}
+
+.section-2 div div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-2 p{
+    width: 150px;
+    font-size: 14px;
+    text-align: center;
+    
+}
+
+
+/* END OF SECTION 2*/
